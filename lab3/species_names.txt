@@ -1,0 +1,10 @@
+Haloferax volcanii
+Halobacterium salinarum
+Nanoarchaeum equitans
+Mus musculus
+Homo sapiens
+Spinacia oleracea
+Agrobacterium tumefaciens
+Staphylococcus aureus
+Synechococcus elongatus
+Escherichia coli

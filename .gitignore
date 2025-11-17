@@ -1,0 +1,5 @@
+.venv
+.Rhistory
+.RData
+*.fasta*
+**/ml_trees/

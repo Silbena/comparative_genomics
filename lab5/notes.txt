@@ -1,0 +1,10 @@
+The data were retrieved with batch download from Swiss-Prot database using:
+(protein_name:"hemoglobin subunit alpha").
+
+SharedPhyogeneticInfo focuces on topology.
+TreeDist measures distances beetween leafs.
+
+alignment -> mafft
+ml -> RAxML
+mp -> TNT?
+nj ->
